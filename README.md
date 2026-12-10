@@ -36,13 +36,3 @@ Detallo los cuatro controles de la consigna:
 | HubSpot | crm.objects.contacts.read y crm.objects.contacts.write | Search, Upsert |
 | Slack | Chat: write en un solo canal | Post message |
 
-## Credenciales
-
-## Canal creado en Slack
-
-Usuario creado en HubSpot
-
-
-## Correo recibido en la pestaña Borrador
-
-Correo con asunto "Out of office"
