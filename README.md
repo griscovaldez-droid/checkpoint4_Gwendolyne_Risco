@@ -1,4 +1,3 @@
-[checkpoint4_Gwendolyne_Risco (2).md](https://github.com/user-attachments/files/36136020/checkpoint4_Gwendolyne_Risco.2.md)
 ## Integraciones Avanzadas e Interconexión de Sistemas
 
 Proyecto: Asistente de la Clínica Viva Salud
